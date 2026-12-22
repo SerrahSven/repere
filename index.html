@@ -23,13 +23,17 @@
         flex: 1;
       }
     </style>
-  <link rel="icon" href="/repere/favicon.ico"/></head>
+  <link rel="icon" href="/repere/favicon.ico"/><link rel="manifest" href="/repere/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/repere/pwa/apple-touch-icon.png">
+<meta name="theme-color" content="#1F6F68">
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('/repere/sw.js', { scope: '/repere/' }); });</script>
+</head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/repere/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/repere/_expo/static/js/web/__common-5cd2e96a3c427490e34f6aaae8a1a689.js" defer></script><script src="/repere/_expo/static/js/web/entry-06a48cf5764f3b0c3839a0edb2d5b1d1.js" defer></script>
+  <script src="/repere/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/repere/_expo/static/js/web/__common-5cd2e96a3c427490e34f6aaae8a1a689.js" defer></script><script src="/repere/_expo/static/js/web/entry-70b255740fed7839482f90c332940079.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+{
+  "name": "Repère : suivi TDAH",
+  "short_name": "Repère",
+  "description": "Journal de suivi TDA, TDH et TDAH : symptômes, courbes et exercices.",
+  "lang": "fr",
+  "id": "/repere/",
+  "start_url": "/repere/",
+  "scope": "/repere/",
+  "display": "standalone",
+  "background_color": "#F6F5F1",
+  "theme_color": "#1F6F68",
+  "icons": [
+    {
+      "src": "/repere/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/repere/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/repere/pwa/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
